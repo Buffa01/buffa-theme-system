@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-grid",
+  "source": "sections/sp-video-grid.liquid",
+  "schema_name": "🚀SP - Video Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

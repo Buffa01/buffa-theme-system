@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-review-grid",
+  "source": "sections/sp-review-grid.liquid",
+  "schema_name": "🚀SP - Review Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce-base",
+  "description": "Preset para ecommerce general con base de conversión.",
+  "core": true,
+  "components": [
+    "featured-collection",
+    "multicolumn",
+    "icons-with-content",
+    "comparison-table",
+    "featured-blog",
+    "newsletter"
+  ]
+}

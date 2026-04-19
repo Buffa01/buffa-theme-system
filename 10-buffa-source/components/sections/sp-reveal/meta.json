@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-reveal",
+  "source": "sections/sp-reveal.liquid",
+  "schema_name": "🚀SP - Reveal",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

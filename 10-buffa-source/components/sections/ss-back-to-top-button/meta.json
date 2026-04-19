@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-back-to-top-button",
+  "source": "sections/ss-back-to-top-button.liquid",
+  "schema_name": "SS - Back to top arrow",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

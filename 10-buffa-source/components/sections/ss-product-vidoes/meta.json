@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-product-vidoes",
+  "source": "sections/ss-product-vidoes.liquid",
+  "schema_name": "SS - Product Videos",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

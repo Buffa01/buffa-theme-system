@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-image-standalone",
+  "source": "sections/sp-image-standalone.liquid",
+  "schema_name": "🚀SP - Image Standalone",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

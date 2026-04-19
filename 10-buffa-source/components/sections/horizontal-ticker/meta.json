@@ -1,0 +1,9 @@
+{
+  "section_type": "horizontal-ticker",
+  "source": "sections/horizontal-ticker.liquid",
+  "schema_name": "Horizontal Ticker",
+  "vendor": "shrine",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

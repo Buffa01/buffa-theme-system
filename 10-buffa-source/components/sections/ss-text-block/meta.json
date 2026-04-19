@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-text-block",
+  "source": "sections/ss-text-block.liquid",
+  "schema_name": "SS - Text block",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

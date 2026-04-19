@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-gallery-1",
+  "source": "sections/ss-gallery-1.liquid",
+  "schema_name": "SS - Image Gallery",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

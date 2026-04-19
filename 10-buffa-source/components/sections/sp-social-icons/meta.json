@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-social-icons",
+  "source": "sections/sp-social-icons.liquid",
+  "schema_name": "🚀SP - Social Icons",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

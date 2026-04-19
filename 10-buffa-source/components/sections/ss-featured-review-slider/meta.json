@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-featured-review-slider",
+  "source": "sections/ss-featured-review-slider.liquid",
+  "schema_name": "SS - Review Slider",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

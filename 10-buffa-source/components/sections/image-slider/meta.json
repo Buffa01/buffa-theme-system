@@ -1,0 +1,11 @@
+{
+  "section_type": "image-slider",
+  "source": "sections/image-slider.liquid",
+  "schema_name": "Image/Video Slider",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [
+    "templates/product.json"
+  ],
+  "is_core": false
+}

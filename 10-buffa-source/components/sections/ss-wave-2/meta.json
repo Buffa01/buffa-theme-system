@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-wave-2",
+  "source": "sections/ss-wave-2.liquid",
+  "schema_name": "SS - Wave #2",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

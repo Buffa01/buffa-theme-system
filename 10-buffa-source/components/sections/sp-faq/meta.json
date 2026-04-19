@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-faq",
+  "source": "sections/sp-faq.liquid",
+  "schema_name": "🚀SP - FAQ",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

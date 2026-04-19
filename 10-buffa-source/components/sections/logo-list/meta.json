@@ -1,0 +1,9 @@
+{
+  "section_type": "logo-list",
+  "source": "sections/logo-list.liquid",
+  "schema_name": "Featured on",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

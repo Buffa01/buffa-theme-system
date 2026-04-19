@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-custom-html",
+  "source": "sections/sp-custom-html.liquid",
+  "schema_name": "🚀SP - HTML",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

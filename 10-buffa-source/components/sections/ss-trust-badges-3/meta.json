@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-trust-badges-3",
+  "source": "sections/ss-trust-badges-3.liquid",
+  "schema_name": "SS - Trust Badges #3",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

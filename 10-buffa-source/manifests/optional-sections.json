@@ -1,0 +1,2120 @@
+[
+  {
+    "section_type": "bundle-deals",
+    "source": "sections/bundle-deals.liquid",
+    "schema_name": "Bundle deals",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "collage",
+    "source": "sections/collage.liquid",
+    "schema_name": "t:sections.collage.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/collection.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "collapsible-content",
+    "source": "sections/collapsible-content.liquid",
+    "schema_name": "t:sections.collapsible_content.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/page.faq.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "collection-list",
+    "source": "sections/collection-list.liquid",
+    "schema_name": "t:sections.collection-list.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "colors-changer",
+    "source": "sections/colors-changer.liquid",
+    "schema_name": "Store colors changer",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "comparison-slider",
+    "source": "sections/comparison-slider.liquid",
+    "schema_name": "Before & After slider",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "comparison-table",
+    "source": "sections/comparison-table.liquid",
+    "schema_name": "Comparison table",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/index.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "contact-form",
+    "source": "sections/contact-form.liquid",
+    "schema_name": "t:sections.contact-form.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/index.json",
+      "templates/page.contact.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "content-tabs",
+    "source": "sections/content-tabs.liquid",
+    "schema_name": "Content tabs",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "custom-columns",
+    "source": "sections/custom-columns.liquid",
+    "schema_name": "Custom columns",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "custom-liquid",
+    "source": "sections/custom-liquid.liquid",
+    "schema_name": "t:sections.custom-liquid.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "email-signup-banner",
+    "source": "sections/email-signup-banner.liquid",
+    "schema_name": "t:sections.email-signup-banner.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/password.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "facebook-testimonials",
+    "source": "sections/facebook-testimonials.liquid",
+    "schema_name": "Facebook testimonials",
+    "vendor": "shrine",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "featured-blog",
+    "source": "sections/featured-blog.liquid",
+    "schema_name": "t:sections.featured-blog.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "featured-collection",
+    "source": "sections/featured-collection.liquid",
+    "schema_name": "t:sections.featured-collection.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/cart.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "featured-product",
+    "source": "sections/featured-product.liquid",
+    "schema_name": "t:sections.featured-product.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "global-music-player",
+    "source": "sections/global-music-player.liquid",
+    "schema_name": "Global Music Player",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "horizontal-ticker",
+    "source": "sections/horizontal-ticker.liquid",
+    "schema_name": "Horizontal Ticker",
+    "vendor": "shrine",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "icon-bar",
+    "source": "sections/icon-bar.liquid",
+    "schema_name": "Icon Bar",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/index.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "icons-with-content",
+    "source": "sections/icons-with-content.liquid",
+    "schema_name": "Icons with content",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "image-banner",
+    "source": "sections/image-banner.liquid",
+    "schema_name": "t:sections.image-banner.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "image-slider",
+    "source": "sections/image-slider.liquid",
+    "schema_name": "Image/Video Slider",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "image-with-text",
+    "source": "sections/image-with-text.liquid",
+    "schema_name": "t:sections.image-with-text.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/page.track-order.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "insta-stories",
+    "source": "sections/insta-stories.liquid",
+    "schema_name": "Instagram stories",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "logo-list",
+    "source": "sections/logo-list.liquid",
+    "schema_name": "Featured on",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "multicolumn",
+    "source": "sections/multicolumn.liquid",
+    "schema_name": "multicolumn",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "multirow",
+    "source": "sections/multirow.liquid",
+    "schema_name": "t:sections.multirow.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "music-player",
+    "source": "sections/music-player.liquid",
+    "schema_name": "Music Player",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "newsletter",
+    "source": "sections/newsletter.liquid",
+    "schema_name": "t:sections.newsletter.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/404.json",
+      "templates/article.json",
+      "templates/blog.json",
+      "templates/cart.json",
+      "templates/collection.json",
+      "templates/list-collections.json",
+      "templates/page.sobre-nosotros.json",
+      "templates/search.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "page",
+    "source": "sections/page.liquid",
+    "schema_name": "t:sections.page.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "parallax-hero",
+    "source": "sections/parallax-hero.liquid",
+    "schema_name": "3D Parallax hero",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "pricing-table",
+    "source": "sections/pricing-table.liquid",
+    "schema_name": "Pricing table",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "product-features",
+    "source": "sections/product-features.liquid",
+    "schema_name": "Product features",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "promo-popup",
+    "source": "sections/promo-popup.liquid",
+    "schema_name": "Promo Pop-Up",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "results",
+    "source": "sections/results.liquid",
+    "schema_name": "Results",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "rich-text",
+    "source": "sections/rich-text.liquid",
+    "schema_name": "t:sections.rich-text.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/index.json",
+      "templates/page.contact.json",
+      "templates/page.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "scroll-to-top-btn",
+    "source": "sections/scroll-to-top-btn.liquid",
+    "schema_name": "Scroll to Top Button",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "section-divider",
+    "source": "sections/section-divider.liquid",
+    "schema_name": "Section divider",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "section-group",
+    "source": "sections/section-group.liquid",
+    "schema_name": "Sections group",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "shoppable-image",
+    "source": "sections/shoppable-image.liquid",
+    "schema_name": "Shoppable image",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "slideshow-hero",
+    "source": "sections/slideshow-hero.liquid",
+    "schema_name": "Slideshow hero",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "slideshow",
+    "source": "sections/slideshow.liquid",
+    "schema_name": "t:sections.slideshow.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/index.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-24-hour-count-dow",
+    "source": "sections/sp-24-hour-count-dow.liquid",
+    "schema_name": "24 Hour Countdown Timer",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-24-hour-count-down",
+    "source": "sections/sp-24-hour-count-down.liquid",
+    "schema_name": "🚀SP - 24 Hour Count Down",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-about-grace",
+    "source": "sections/sp-about-grace.liquid",
+    "schema_name": "🚀SP - About Grace",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-about-medison",
+    "source": "sections/sp-about-medison.liquid",
+    "schema_name": "🚀SP - About Medison",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-about-penelop",
+    "source": "sections/sp-about-penelop.liquid",
+    "schema_name": "🚀SP - About Penelop",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-accordion-feature",
+    "source": "sections/sp-accordion-feature.liquid",
+    "schema_name": "🚀SP - Accordion Feature",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-accordion-image-g",
+    "source": "sections/sp-accordion-image-g.liquid",
+    "schema_name": "🚀SP - Accordion Image G",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-accordion-media-g",
+    "source": "sections/sp-accordion-media-g.liquid",
+    "schema_name": "🚀SP - Accordion Media G",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-accordion",
+    "source": "sections/sp-accordion.liquid",
+    "schema_name": "🚀SP - Accordion",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-action-button",
+    "source": "sections/sp-action-button.liquid",
+    "schema_name": "🚀SP - Action Button",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-animate",
+    "source": "sections/sp-animate.liquid",
+    "schema_name": "🚀SP - Animate",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-annotations",
+    "source": "sections/sp-annotations.liquid",
+    "schema_name": "🚀SP - Annotations",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-before-and-after",
+    "source": "sections/sp-before-and-after.liquid",
+    "schema_name": "🚀SP - Before and After",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-benefits",
+    "source": "sections/sp-benefits.liquid",
+    "schema_name": "🚀SP - Benefits",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-card-grid",
+    "source": "sections/sp-card-grid.liquid",
+    "schema_name": "🚀SP - Card Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-circle-menu",
+    "source": "sections/sp-circle-menu.liquid",
+    "schema_name": "🚀SP - Circle Menu",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-comparison-grid",
+    "source": "sections/sp-comparison-grid.liquid",
+    "schema_name": "🚀SP - Comparison Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-contact-form-moda",
+    "source": "sections/sp-contact-form-moda.liquid",
+    "schema_name": "🚀SP - Contact Form Moda",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-contact-form-with",
+    "source": "sections/sp-contact-form-with.liquid",
+    "schema_name": "🚀SP - Contact Form with",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-contact-form",
+    "source": "sections/sp-contact-form.liquid",
+    "schema_name": "🚀SP - Contact Form",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-contact-modal",
+    "source": "sections/sp-contact-modal.liquid",
+    "schema_name": "🚀SP - Contact Modal",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-copy-banner",
+    "source": "sections/sp-copy-banner.liquid",
+    "schema_name": "🚀SP - Copy Banner",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-count-down-banner",
+    "source": "sections/sp-count-down-banner.liquid",
+    "schema_name": "🚀SP - Count Down Banner",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-count-down-to-dat",
+    "source": "sections/sp-count-down-to-dat.liquid",
+    "schema_name": "🚀SP - Count Down to Dat",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-count-down-to-date",
+    "source": "sections/sp-count-down-to-date.liquid",
+    "schema_name": "🚀SP - Count Down to Date",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-count-up-banner",
+    "source": "sections/sp-count-up-banner.liquid",
+    "schema_name": "🚀SP - Count Up Banner",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-counter",
+    "source": "sections/sp-counter.liquid",
+    "schema_name": "🚀SP - Counter",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-custom-html",
+    "source": "sections/sp-custom-html.liquid",
+    "schema_name": "🚀SP - HTML",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-details-modal",
+    "source": "sections/sp-details-modal.liquid",
+    "schema_name": "🚀SP - Details Modal",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-diptych",
+    "source": "sections/sp-diptych.liquid",
+    "schema_name": "🚀SP - Diptych",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-divider",
+    "source": "sections/sp-divider.liquid",
+    "schema_name": "🚀SP - Divider",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-faq-plus",
+    "source": "sections/sp-faq-plus.liquid",
+    "schema_name": "🚀SP - FAQ Plus",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-faq-sync",
+    "source": "sections/sp-faq-sync.liquid",
+    "schema_name": "🚀SP - FAQ Sync",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-faq-with-image",
+    "source": "sections/sp-faq-with-image.liquid",
+    "schema_name": "🚀SP - FAQ with Image",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-faq",
+    "source": "sections/sp-faq.liquid",
+    "schema_name": "🚀SP - FAQ",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-feature-grid-to-s",
+    "source": "sections/sp-feature-grid-to-s.liquid",
+    "schema_name": "🚀SP - Feature Grid to S",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-feature-grid",
+    "source": "sections/sp-feature-grid.liquid",
+    "schema_name": "🚀SP - Feature Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-features-bella",
+    "source": "sections/sp-features-bella.liquid",
+    "schema_name": "🚀SP - Features-Bella-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-features-claire",
+    "source": "sections/sp-features-claire.liquid",
+    "schema_name": "🚀SP - Features-Claire-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-features-ivy",
+    "source": "sections/sp-features-ivy.liquid",
+    "schema_name": "🚀SP - Features-Ivy-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-features-mira",
+    "source": "sections/sp-features-mira.liquid",
+    "schema_name": "🚀SP - Features-Mira-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-filmstrip",
+    "source": "sections/sp-filmstrip.liquid",
+    "schema_name": "🚀SP - Filmstrip",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-fun-grid",
+    "source": "sections/sp-fun-grid.liquid",
+    "schema_name": "🚀SP - Fun Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gallery-chloe",
+    "source": "sections/sp-gallery-chloe.liquid",
+    "schema_name": "🚀SP - Gallery-Chloe-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gallery-eleanor",
+    "source": "sections/sp-gallery-eleanor.liquid",
+    "schema_name": "🚀SP - Gallery-Eleanor-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gallery-emily",
+    "source": "sections/sp-gallery-emily.liquid",
+    "schema_name": "🚀SP - Gallery-Emily-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gallery-violet",
+    "source": "sections/sp-gallery-violet.liquid",
+    "schema_name": "🚀SP - Gallery-Violet-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gallery-zoey",
+    "source": "sections/sp-gallery-zoey.liquid",
+    "schema_name": "🚀SP - Gallery-Zoey-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-gift-card-upsell",
+    "source": "sections/sp-gift-card-upsell.liquid",
+    "schema_name": "🚀SP - Gift Card Upsell",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-headline-with-p1",
+    "source": "sections/sp-headline-with-p1.liquid",
+    "schema_name": "🚀SP - Headline with Pil",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-headline-with-p2",
+    "source": "sections/sp-headline-with-p2.liquid",
+    "schema_name": "🚀SP - Headline with Pil",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-headline",
+    "source": "sections/sp-headline.liquid",
+    "schema_name": "🚀SP - Headline",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-camila",
+    "source": "sections/sp-hero-camila.liquid",
+    "schema_name": "🚀SP - Hero-Camila-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-charlotte",
+    "source": "sections/sp-hero-charlotte.liquid",
+    "schema_name": "🚀SP - Hero-Charlotte-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-gianna",
+    "source": "sections/sp-hero-gianna.liquid",
+    "schema_name": "🚀SP - Hero-Gianna-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-mia",
+    "source": "sections/sp-hero-mia.liquid",
+    "schema_name": "🚀SP - Hero-Mia-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-parallax",
+    "source": "sections/sp-hero-parallax.liquid",
+    "schema_name": "🚀SP - Hero Parallax",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero-slider",
+    "source": "sections/sp-hero-slider.liquid",
+    "schema_name": "🚀SP - Hero Slider",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hero",
+    "source": "sections/sp-hero.liquid",
+    "schema_name": "🚀SP - Hero",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-hotspots",
+    "source": "sections/sp-hotspots.liquid",
+    "schema_name": "🚀SP - Hotspots",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-icon-banner",
+    "source": "sections/sp-icon-banner.liquid",
+    "schema_name": "🚀SP - Icon Banner",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-icon-grid",
+    "source": "sections/sp-icon-grid.liquid",
+    "schema_name": "🚀SP - Icon Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-icon-list",
+    "source": "sections/sp-icon-list.liquid",
+    "schema_name": "🚀SP - Icon List",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-contact-form",
+    "source": "sections/sp-image-contact-form.liquid",
+    "schema_name": "🚀SP - Image Contact Form",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-grid",
+    "source": "sections/sp-image-grid.liquid",
+    "schema_name": "🚀SP - Image Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-icon-grid-t",
+    "source": "sections/sp-image-icon-grid-t.liquid",
+    "schema_name": "🚀SP - Image Icon Grid t",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-icon-grid",
+    "source": "sections/sp-image-icon-grid.liquid",
+    "schema_name": "🚀SP - Image Icon Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-lily",
+    "source": "sections/sp-image-lily.liquid",
+    "schema_name": "🚀SP - Image-Lily-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-marquee",
+    "source": "sections/sp-image-marquee.liquid",
+    "schema_name": "🚀SP - Image Marquee",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-masonry-gri",
+    "source": "sections/sp-image-masonry-gri.liquid",
+    "schema_name": "🚀SP - Image Masonry Gri",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-price-grid",
+    "source": "sections/sp-image-price-grid.liquid",
+    "schema_name": "🚀SP - Image Price Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-review-grid",
+    "source": "sections/sp-image-review-grid.liquid",
+    "schema_name": "🚀SP - Image Review Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-review-maso",
+    "source": "sections/sp-image-review-maso.liquid",
+    "schema_name": "🚀SP - Image Review Maso",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-riley",
+    "source": "sections/sp-image-riley.liquid",
+    "schema_name": "🚀SP - Image Riley",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-standalone",
+    "source": "sections/sp-image-standalone.liquid",
+    "schema_name": "🚀SP - Image Standalone",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-swap-grid",
+    "source": "sections/sp-image-swap-grid.liquid",
+    "schema_name": "🚀SP - Image Swap Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-image-with-text",
+    "source": "sections/sp-image-with-text.liquid",
+    "schema_name": "🚀SP - Image with Text",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-instafeed-2",
+    "source": "sections/sp-instafeed-2.liquid",
+    "schema_name": "🚀SP - Instafeed #2",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-link-grid",
+    "source": "sections/sp-link-grid.liquid",
+    "schema_name": "🚀SP - Link Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-link-hero",
+    "source": "sections/sp-link-hero.liquid",
+    "schema_name": "🚀SP - Link Hero",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-margin-adjuster",
+    "source": "sections/sp-margin-adjuster.liquid",
+    "schema_name": "SP-Margin-Adjuster",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-marquee-banner",
+    "source": "sections/sp-marquee-banner.liquid",
+    "schema_name": "🚀SP - Marquee Banner",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-marquee-hero",
+    "source": "sections/sp-marquee-hero.liquid",
+    "schema_name": "🚀SP - Marquee Hero",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-marquee",
+    "source": "sections/sp-marquee.liquid",
+    "schema_name": "🚀SP - Marquee",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-masonry-feature",
+    "source": "sections/sp-masonry-feature.liquid",
+    "schema_name": "🚀SP - Masonry Feature",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-masonry",
+    "source": "sections/sp-masonry.liquid",
+    "schema_name": "🚀SP - Masonry",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-media-grid",
+    "source": "sections/sp-media-grid.liquid",
+    "schema_name": "🚀SP - Media Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-media-masonry-gri",
+    "source": "sections/sp-media-masonry-gri.liquid",
+    "schema_name": "🚀SP - Media Masonry Gri",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-media-review-grid",
+    "source": "sections/sp-media-review-grid.liquid",
+    "schema_name": "🚀SP - Media Review Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-media-review-maso",
+    "source": "sections/sp-media-review-maso.liquid",
+    "schema_name": "🚀SP - Media Review Maso",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-mixed-media-grid",
+    "source": "sections/sp-mixed-media-grid.liquid",
+    "schema_name": "🚀SP - Mixed Media Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-mixed-media-marqu",
+    "source": "sections/sp-mixed-media-marqu.liquid",
+    "schema_name": "🚀SP - Mixed Media Marqu",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-mixed-media-slide",
+    "source": "sections/sp-mixed-media-slide.liquid",
+    "schema_name": "🚀SP - Mixed Media Slide",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-offset-feature",
+    "source": "sections/sp-offset-feature.liquid",
+    "schema_name": "🚀SP - Offset Feature",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-page-tag",
+    "source": "sections/sp-page-tag.liquid",
+    "schema_name": "🚀SP - Page Tag",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-partners-lyla",
+    "source": "sections/sp-partners-lyla.liquid",
+    "schema_name": "🚀SP - Partners-Lyla-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-partners-rose",
+    "source": "sections/sp-partners-rose.liquid",
+    "schema_name": "🚀SP - Partners-Rose-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-payment-icons",
+    "source": "sections/sp-payment-icons.liquid",
+    "schema_name": "🚀SP - Payment Icons",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-price-grid",
+    "source": "sections/sp-price-grid.liquid",
+    "schema_name": "🚀SP - Price Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-products-vivian",
+    "source": "sections/sp-products-vivian.liquid",
+    "schema_name": "🚀SP - Product-Vivian-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-profile-grid",
+    "source": "sections/sp-profile-grid.liquid",
+    "schema_name": "🚀SP - Profile Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-promo-nova",
+    "source": "sections/sp-promo-nova.liquid",
+    "schema_name": "🚀SP - Promo-Nova-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-quote-lilian",
+    "source": "sections/sp-quote-lilian.liquid",
+    "schema_name": "🚀SP - Quote-Lillian-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-reveal",
+    "source": "sections/sp-reveal.liquid",
+    "schema_name": "🚀SP - Reveal",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-callout",
+    "source": "sections/sp-review-callout.liquid",
+    "schema_name": "🚀SP - Review Callout",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-grid",
+    "source": "sections/sp-review-grid.liquid",
+    "schema_name": "🚀SP - Review Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-masonry",
+    "source": "sections/sp-review-masonry.liquid",
+    "schema_name": "🚀SP - Review Masonry",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-parallax",
+    "source": "sections/sp-review-parallax.liquid",
+    "schema_name": "🚀SP - Review Parallax",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-slider",
+    "source": "sections/sp-review-slider.liquid",
+    "schema_name": "🚀SP - Review Slider",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-review-standalone",
+    "source": "sections/sp-review-standalone.liquid",
+    "schema_name": "🚀SP - Review Standalone",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-rich-text-grid",
+    "source": "sections/sp-rich-text-grid.liquid",
+    "schema_name": "🚀SP - Rich Text Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-rounded-feature",
+    "source": "sections/sp-rounded-feature.liquid",
+    "schema_name": "🚀SP - Rounded Feature",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-size-chart",
+    "source": "sections/sp-size-chart.liquid",
+    "schema_name": "🚀SP - Size Chart",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-slider-aurora",
+    "source": "sections/sp-slider-aurora.liquid",
+    "schema_name": "🚀SP - Slider-Aurora-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-slider-bailey",
+    "source": "sections/sp-slider-bailey.liquid",
+    "schema_name": "🚀SP - Slider-Bailey-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-slideshow-text",
+    "source": "sections/sp-slideshow-text.liquid",
+    "schema_name": "🚀SP - Slideshow Text",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-slideshow",
+    "source": "sections/sp-slideshow.liquid",
+    "schema_name": "🚀SP - Slideshow",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-social-icons",
+    "source": "sections/sp-social-icons.liquid",
+    "schema_name": "🚀SP - Social Icons",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-split-parallax",
+    "source": "sections/sp-split-parallax.liquid",
+    "schema_name": "🚀SP - Split Parallax",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-tabs",
+    "source": "sections/sp-tabs.liquid",
+    "schema_name": "🚀SP - Tabs",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-team-madeline",
+    "source": "sections/sp-team-madeline.liquid",
+    "schema_name": "🚀SP - Team-Madeline-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [
+      "templates/page.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-testimonials-grid",
+    "source": "sections/sp-testimonials-grid.liquid",
+    "schema_name": "🚀SP - Testimonials Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-text-alice",
+    "source": "sections/sp-text-alice.liquid",
+    "schema_name": "🚀SP - Text-Alice-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-text-hailey",
+    "source": "sections/sp-text-hailey.liquid",
+    "schema_name": "🚀SP - Text-Hailey-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-text-quinn",
+    "source": "sections/sp-text-quinn.liquid",
+    "schema_name": "🚀SP - Text-Quinn-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-tiles",
+    "source": "sections/sp-tiles.liquid",
+    "schema_name": "🚀SP - Tiles",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-triptych",
+    "source": "sections/sp-triptych.liquid",
+    "schema_name": "🚀SP - Triptych",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-trust-badges",
+    "source": "sections/sp-trust-badges.liquid",
+    "schema_name": "🚀SP - Trust Badges",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-cora",
+    "source": "sections/sp-video-cora.liquid",
+    "schema_name": "🚀SP - Video-Cora-01",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-grid-to-sli",
+    "source": "sections/sp-video-grid-to-sli.liquid",
+    "schema_name": "🚀SP - Video Grid to Sli",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-grid",
+    "source": "sections/sp-video-grid.liquid",
+    "schema_name": "🚀SP - Video Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-hero",
+    "source": "sections/sp-video-hero.liquid",
+    "schema_name": "🚀SP - Video Hero",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [
+      "templates/index.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-icon-grid",
+    "source": "sections/sp-video-icon-grid.liquid",
+    "schema_name": "🚀SP - Video Icon Grid",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-modal",
+    "source": "sections/sp-video-modal.liquid",
+    "schema_name": "🚀SP - Video Modal",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-rich-text",
+    "source": "sections/sp-video-rich-text.liquid",
+    "schema_name": "🚀SP - Video Rich Text",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-slideshow",
+    "source": "sections/sp-video-slideshow.liquid",
+    "schema_name": "🚀SP -Video Slideshow",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-standalone",
+    "source": "sections/sp-video-standalone.liquid",
+    "schema_name": "🚀SP - Video Standalone",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "sp-video-with-text",
+    "source": "sections/sp-video-with-text.liquid",
+    "schema_name": "🚀SP - Video with Text",
+    "vendor": "sections-pro",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "special-banner",
+    "source": "sections/special-banner.liquid",
+    "schema_name": "t:sections.special_banner.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "spotlight-block",
+    "source": "sections/spotlight-block.liquid",
+    "schema_name": "t:sections.spotlight_block.presets.section",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "spotlight-products",
+    "source": "sections/spotlight-products.liquid",
+    "schema_name": "t:sections.spotlight-products.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-announcement-bar-slider",
+    "source": "sections/ss-announcement-bar-slider.liquid",
+    "schema_name": "SS - Announcement Slider",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-atc-button-3",
+    "source": "sections/ss-atc-button-3.liquid",
+    "schema_name": "SS - ATC Button #3",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-atc-button-4",
+    "source": "sections/ss-atc-button-4.liquid",
+    "schema_name": "SS - ATC Button #4",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-back-to-top-button",
+    "source": "sections/ss-back-to-top-button.liquid",
+    "schema_name": "SS - Back to top arrow",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-before-after-image-4",
+    "source": "sections/ss-before-after-image-4.liquid",
+    "schema_name": "SS - Before / After #4",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-bento-grid",
+    "source": "sections/ss-bento-grid.liquid",
+    "schema_name": "SS - Bento Grid",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-blog-2",
+    "source": "sections/ss-blog-2.liquid",
+    "schema_name": "SS - Blog #2",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-circle-menu",
+    "source": "sections/ss-circle-menu.liquid",
+    "schema_name": "SS - Circle menu",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-comparison-table-4",
+    "source": "sections/ss-comparison-table-4.liquid",
+    "schema_name": "SS - Comparison Table #4",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-comparison-table-6",
+    "source": "sections/ss-comparison-table-6.liquid",
+    "schema_name": "SS - Comparison Table #6",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-cookie-banner",
+    "source": "sections/ss-cookie-banner.liquid",
+    "schema_name": "SS - Cookie Banner",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-counter",
+    "source": "sections/ss-counter.liquid",
+    "schema_name": "SS - Counter",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-delivery-timer",
+    "source": "sections/ss-delivery-timer.liquid",
+    "schema_name": "SS - Delivery Timer",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-feature-1",
+    "source": "sections/ss-feature-1.liquid",
+    "schema_name": "SS Feature #1",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-feature-12",
+    "source": "sections/ss-feature-12.liquid",
+    "schema_name": "SS - Feature #12",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-feature-13",
+    "source": "sections/ss-feature-13.liquid",
+    "schema_name": "SS - Feature #13",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-feature-7",
+    "source": "sections/ss-feature-7.liquid",
+    "schema_name": "SS - Feature #7",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-featured-collection-2",
+    "source": "sections/ss-featured-collection-2.liquid",
+    "schema_name": "Featured Collection #2",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-featured-review-slider",
+    "source": "sections/ss-featured-review-slider.liquid",
+    "schema_name": "SS - Review Slider",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-form-builder",
+    "source": "sections/ss-form-builder.liquid",
+    "schema_name": "SS - Contact Form",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-gallery-1",
+    "source": "sections/ss-gallery-1.liquid",
+    "schema_name": "SS - Image Gallery",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-glow-testimonial",
+    "source": "sections/ss-glow-testimonial.liquid",
+    "schema_name": "SS - Glow Testimonial",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-hero-6",
+    "source": "sections/ss-hero-6.liquid",
+    "schema_name": "SS - Hero #6",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-instafeed-2",
+    "source": "sections/ss-instafeed-2.liquid",
+    "schema_name": "SS - Instafeed #2",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-instafeed-3",
+    "source": "sections/ss-instafeed-3.liquid",
+    "schema_name": "SS - Instafeed #3",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-instafeed",
+    "source": "sections/ss-instafeed.liquid",
+    "schema_name": "SS - Instafeed",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-parallax-banner",
+    "source": "sections/ss-parallax-banner.liquid",
+    "schema_name": "SS - Parallax Banner",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-product-vidoes",
+    "source": "sections/ss-product-vidoes.liquid",
+    "schema_name": "SS - Product Videos",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-progress-circles",
+    "source": "sections/ss-progress-circles.liquid",
+    "schema_name": "SS - Progress Circles",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-scrolling-announcement-bar",
+    "source": "sections/ss-scrolling-announcement-bar.liquid",
+    "schema_name": "SS - Announcement Bar",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-simple-faq",
+    "source": "sections/ss-simple-faq.liquid",
+    "schema_name": "Faq",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-slider-2",
+    "source": "sections/ss-slider-2.liquid",
+    "schema_name": "SS - Slider #2",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-slope",
+    "source": "sections/ss-slope.liquid",
+    "schema_name": "SS - Slope",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-tabs-block",
+    "source": "sections/ss-tabs-block.liquid",
+    "schema_name": "SS - Product Tabs",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-testimonial-10",
+    "source": "sections/ss-testimonial-10.liquid",
+    "schema_name": "SS - Testimonials #10",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-testimonial-8",
+    "source": "sections/ss-testimonial-8.liquid",
+    "schema_name": "SS - Testimonial #8",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-text-block-pro",
+    "source": "sections/ss-text-block-pro.liquid",
+    "schema_name": "SS - Text Block",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-text-block",
+    "source": "sections/ss-text-block.liquid",
+    "schema_name": "SS - Text block",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-trust-badges-3",
+    "source": "sections/ss-trust-badges-3.liquid",
+    "schema_name": "SS - Trust Badges #3",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-typewriter",
+    "source": "sections/ss-typewriter.liquid",
+    "schema_name": "SS - Typewriter",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-wave-2",
+    "source": "sections/ss-wave-2.liquid",
+    "schema_name": "SS - Wave #2",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "ss-waves",
+    "source": "sections/ss-waves.liquid",
+    "schema_name": "SS - Wave",
+    "vendor": "section-store",
+    "family": "marketing-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "testimonials",
+    "source": "sections/testimonials.liquid",
+    "schema_name": "Testimonials",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "track-order",
+    "source": "sections/track-order.liquid",
+    "schema_name": "Track order",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/page.track-order.json"
+    ],
+    "is_core": false
+  },
+  {
+    "section_type": "trustpilot-reviews",
+    "source": "sections/trustpilot-reviews.liquid",
+    "schema_name": "Trustpilot reviews",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "vertical-ticker",
+    "source": "sections/vertical-ticker.liquid",
+    "schema_name": "Vertical Ticker",
+    "vendor": "shrine",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  },
+  {
+    "section_type": "video",
+    "source": "sections/video.liquid",
+    "schema_name": "t:sections.video.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": false
+  }
+]

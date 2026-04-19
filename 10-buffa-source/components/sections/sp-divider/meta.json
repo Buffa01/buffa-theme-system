@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-divider",
+  "source": "sections/sp-divider.liquid",
+  "schema_name": "🚀SP - Divider",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

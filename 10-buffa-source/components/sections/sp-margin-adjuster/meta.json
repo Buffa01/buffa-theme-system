@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-margin-adjuster",
+  "source": "sections/sp-margin-adjuster.liquid",
+  "schema_name": "SP-Margin-Adjuster",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

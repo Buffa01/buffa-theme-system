@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-action-button",
+  "source": "sections/sp-action-button.liquid",
+  "schema_name": "🚀SP - Action Button",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

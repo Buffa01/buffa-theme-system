@@ -1,0 +1,9 @@
+{
+  "section_type": "product-features",
+  "source": "sections/product-features.liquid",
+  "schema_name": "Product features",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

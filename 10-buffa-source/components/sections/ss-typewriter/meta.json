@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-typewriter",
+  "source": "sections/ss-typewriter.liquid",
+  "schema_name": "SS - Typewriter",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

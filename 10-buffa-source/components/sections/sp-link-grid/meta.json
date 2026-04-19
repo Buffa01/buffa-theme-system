@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-link-grid",
+  "source": "sections/sp-link-grid.liquid",
+  "schema_name": "🚀SP - Link Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

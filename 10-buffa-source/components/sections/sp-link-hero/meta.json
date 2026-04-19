@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-link-hero",
+  "source": "sections/sp-link-hero.liquid",
+  "schema_name": "🚀SP - Link Hero",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

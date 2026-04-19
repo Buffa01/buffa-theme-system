@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-diptych",
+  "source": "sections/sp-diptych.liquid",
+  "schema_name": "🚀SP - Diptych",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

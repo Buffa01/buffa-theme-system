@@ -1,0 +1,13 @@
+{
+  "name": "catalog-mode",
+  "description": "Preset para catálogo con foco en contacto y validación.",
+  "core": true,
+  "components": [
+    "featured-collection",
+    "collection-list",
+    "icon-bar",
+    "comparison-table",
+    "testimonials",
+    "newsletter"
+  ]
+}

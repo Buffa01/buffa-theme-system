@@ -1,0 +1,11 @@
+{
+  "section_type": "custom-columns",
+  "source": "sections/custom-columns.liquid",
+  "schema_name": "Custom columns",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [
+    "templates/product.json"
+  ],
+  "is_core": false
+}

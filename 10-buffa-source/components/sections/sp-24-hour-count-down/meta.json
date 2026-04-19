@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-24-hour-count-down",
+  "source": "sections/sp-24-hour-count-down.liquid",
+  "schema_name": "🚀SP - 24 Hour Count Down",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

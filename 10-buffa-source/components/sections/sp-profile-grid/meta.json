@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-profile-grid",
+  "source": "sections/sp-profile-grid.liquid",
+  "schema_name": "🚀SP - Profile Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

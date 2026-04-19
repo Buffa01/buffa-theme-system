@@ -1,0 +1,11 @@
+{
+  "source_theme": "/Users/nicolasmartinbuffa/Downloads/BuffaAgency-architecture/00-original-theme",
+  "core_sections_count": 38,
+  "optional_sections_count": 230,
+  "cleanup_applied_to_client_example": [
+    "Removed remote vendor script include from layout/theme.liquid",
+    "Removed main visibility gate tied to authentication token",
+    "Removed anti-inspect runtime block",
+    "Removed Authentication and Help groups from settings_schema.json"
+  ]
+}

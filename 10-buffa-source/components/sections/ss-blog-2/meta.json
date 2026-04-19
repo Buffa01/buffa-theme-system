@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-blog-2",
+  "source": "sections/ss-blog-2.liquid",
+  "schema_name": "SS - Blog #2",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

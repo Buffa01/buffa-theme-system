@@ -1,0 +1,9 @@
+{
+  "section_type": "section-group",
+  "source": "sections/section-group.liquid",
+  "schema_name": "Sections group",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

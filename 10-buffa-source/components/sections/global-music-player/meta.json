@@ -1,0 +1,9 @@
+{
+  "section_type": "global-music-player",
+  "source": "sections/global-music-player.liquid",
+  "schema_name": "Global Music Player",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

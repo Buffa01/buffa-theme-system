@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-contact-modal",
+  "source": "sections/sp-contact-modal.liquid",
+  "schema_name": "🚀SP - Contact Modal",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

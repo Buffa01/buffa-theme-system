@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-icon-banner",
+  "source": "sections/sp-icon-banner.liquid",
+  "schema_name": "🚀SP - Icon Banner",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

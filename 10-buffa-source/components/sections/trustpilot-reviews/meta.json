@@ -1,0 +1,9 @@
+{
+  "section_type": "trustpilot-reviews",
+  "source": "sections/trustpilot-reviews.liquid",
+  "schema_name": "Trustpilot reviews",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

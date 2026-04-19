@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-rich-text",
+  "source": "sections/sp-video-rich-text.liquid",
+  "schema_name": "🚀SP - Video Rich Text",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

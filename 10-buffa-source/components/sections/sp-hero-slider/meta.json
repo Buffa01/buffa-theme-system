@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-hero-slider",
+  "source": "sections/sp-hero-slider.liquid",
+  "schema_name": "🚀SP - Hero Slider",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

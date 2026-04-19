@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-featured-collection-2",
+  "source": "sections/ss-featured-collection-2.liquid",
+  "schema_name": "Featured Collection #2",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

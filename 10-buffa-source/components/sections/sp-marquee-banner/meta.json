@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-marquee-banner",
+  "source": "sections/sp-marquee-banner.liquid",
+  "schema_name": "🚀SP - Marquee Banner",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

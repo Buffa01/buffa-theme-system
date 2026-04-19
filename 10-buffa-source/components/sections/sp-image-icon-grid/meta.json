@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-image-icon-grid",
+  "source": "sections/sp-image-icon-grid.liquid",
+  "schema_name": "🚀SP - Image Icon Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

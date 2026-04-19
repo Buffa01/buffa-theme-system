@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-size-chart",
+  "source": "sections/sp-size-chart.liquid",
+  "schema_name": "🚀SP - Size Chart",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

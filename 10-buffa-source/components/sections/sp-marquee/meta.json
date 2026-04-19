@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-marquee",
+  "source": "sections/sp-marquee.liquid",
+  "schema_name": "🚀SP - Marquee",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

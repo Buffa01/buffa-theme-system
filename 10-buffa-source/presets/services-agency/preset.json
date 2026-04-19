@@ -1,0 +1,14 @@
+{
+  "name": "services-agency",
+  "description": "Preset orientado a webs de servicios y captación.",
+  "core": true,
+  "components": [
+    "sp-video-hero",
+    "rich-text",
+    "icon-bar",
+    "comparison-table",
+    "contact-form",
+    "faq",
+    "icons-with-content"
+  ]
+}

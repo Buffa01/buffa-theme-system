@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-fun-grid",
+  "source": "sections/sp-fun-grid.liquid",
+  "schema_name": "🚀SP - Fun Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

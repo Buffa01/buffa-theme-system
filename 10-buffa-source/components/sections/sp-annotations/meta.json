@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-annotations",
+  "source": "sections/sp-annotations.liquid",
+  "schema_name": "🚀SP - Annotations",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

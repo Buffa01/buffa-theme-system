@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-review-standalone",
+  "source": "sections/sp-review-standalone.liquid",
+  "schema_name": "🚀SP - Review Standalone",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

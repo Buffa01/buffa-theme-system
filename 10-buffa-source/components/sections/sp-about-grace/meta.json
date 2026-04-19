@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-about-grace",
+  "source": "sections/sp-about-grace.liquid",
+  "schema_name": "🚀SP - About Grace",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

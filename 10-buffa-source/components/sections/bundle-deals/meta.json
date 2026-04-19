@@ -1,0 +1,9 @@
+{
+  "section_type": "bundle-deals",
+  "source": "sections/bundle-deals.liquid",
+  "schema_name": "Bundle deals",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-slider-2",
+  "source": "sections/ss-slider-2.liquid",
+  "schema_name": "SS - Slider #2",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

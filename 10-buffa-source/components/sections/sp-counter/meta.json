@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-counter",
+  "source": "sections/sp-counter.liquid",
+  "schema_name": "🚀SP - Counter",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

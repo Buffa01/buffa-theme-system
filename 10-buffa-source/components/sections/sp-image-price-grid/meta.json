@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-image-price-grid",
+  "source": "sections/sp-image-price-grid.liquid",
+  "schema_name": "🚀SP - Image Price Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

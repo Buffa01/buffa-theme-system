@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-page-tag",
+  "source": "sections/sp-page-tag.liquid",
+  "schema_name": "🚀SP - Page Tag",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

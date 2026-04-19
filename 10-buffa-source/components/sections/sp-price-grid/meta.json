@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-price-grid",
+  "source": "sections/sp-price-grid.liquid",
+  "schema_name": "🚀SP - Price Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

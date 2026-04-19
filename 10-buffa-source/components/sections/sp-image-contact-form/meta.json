@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-image-contact-form",
+  "source": "sections/sp-image-contact-form.liquid",
+  "schema_name": "🚀SP - Image Contact Form",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

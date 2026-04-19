@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-form-builder",
+  "source": "sections/ss-form-builder.liquid",
+  "schema_name": "SS - Contact Form",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

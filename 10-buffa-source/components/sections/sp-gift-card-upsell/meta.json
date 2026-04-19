@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-gift-card-upsell",
+  "source": "sections/sp-gift-card-upsell.liquid",
+  "schema_name": "🚀SP - Gift Card Upsell",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-icon-grid",
+  "source": "sections/sp-video-icon-grid.liquid",
+  "schema_name": "🚀SP - Video Icon Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

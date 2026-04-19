@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-cookie-banner",
+  "source": "sections/ss-cookie-banner.liquid",
+  "schema_name": "SS - Cookie Banner",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

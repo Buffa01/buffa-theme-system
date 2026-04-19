@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-24-hour-count-dow",
+  "source": "sections/sp-24-hour-count-dow.liquid",
+  "schema_name": "24 Hour Countdown Timer",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

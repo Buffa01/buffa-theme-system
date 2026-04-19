@@ -1,0 +1,9 @@
+{
+  "section_type": "facebook-testimonials",
+  "source": "sections/facebook-testimonials.liquid",
+  "schema_name": "Facebook testimonials",
+  "vendor": "shrine",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

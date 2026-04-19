@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-progress-circles",
+  "source": "sections/ss-progress-circles.liquid",
+  "schema_name": "SS - Progress Circles",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

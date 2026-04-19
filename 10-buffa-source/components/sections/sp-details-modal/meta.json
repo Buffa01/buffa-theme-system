@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-details-modal",
+  "source": "sections/sp-details-modal.liquid",
+  "schema_name": "🚀SP - Details Modal",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

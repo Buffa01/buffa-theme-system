@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-hero-parallax",
+  "source": "sections/sp-hero-parallax.liquid",
+  "schema_name": "🚀SP - Hero Parallax",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

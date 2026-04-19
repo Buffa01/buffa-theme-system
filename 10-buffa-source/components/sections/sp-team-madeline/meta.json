@@ -1,0 +1,11 @@
+{
+  "section_type": "sp-team-madeline",
+  "source": "sections/sp-team-madeline.liquid",
+  "schema_name": "🚀SP - Team-Madeline-01",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [
+    "templates/page.json"
+  ],
+  "is_core": false
+}

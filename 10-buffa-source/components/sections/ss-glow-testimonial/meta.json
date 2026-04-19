@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-glow-testimonial",
+  "source": "sections/ss-glow-testimonial.liquid",
+  "schema_name": "SS - Glow Testimonial",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

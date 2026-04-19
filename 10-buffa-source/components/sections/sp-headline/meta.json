@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-headline",
+  "source": "sections/sp-headline.liquid",
+  "schema_name": "🚀SP - Headline",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

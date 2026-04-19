@@ -1,0 +1,9 @@
+{
+  "section_type": "collection-list",
+  "source": "sections/collection-list.liquid",
+  "schema_name": "t:sections.collection-list.name",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

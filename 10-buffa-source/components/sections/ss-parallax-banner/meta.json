@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-parallax-banner",
+  "source": "sections/ss-parallax-banner.liquid",
+  "schema_name": "SS - Parallax Banner",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-feature-grid",
+  "source": "sections/sp-feature-grid.liquid",
+  "schema_name": "🚀SP - Feature Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

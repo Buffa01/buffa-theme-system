@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-rich-text-grid",
+  "source": "sections/sp-rich-text-grid.liquid",
+  "schema_name": "🚀SP - Rich Text Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

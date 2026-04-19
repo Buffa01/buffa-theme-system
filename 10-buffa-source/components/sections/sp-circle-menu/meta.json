@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-circle-menu",
+  "source": "sections/sp-circle-menu.liquid",
+  "schema_name": "🚀SP - Circle Menu",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

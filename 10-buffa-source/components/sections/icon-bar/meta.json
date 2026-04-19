@@ -1,0 +1,11 @@
+{
+  "section_type": "icon-bar",
+  "source": "sections/icon-bar.liquid",
+  "schema_name": "Icon Bar",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [
+    "templates/index.json"
+  ],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "vertical-ticker",
+  "source": "sections/vertical-ticker.liquid",
+  "schema_name": "Vertical Ticker",
+  "vendor": "shrine",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

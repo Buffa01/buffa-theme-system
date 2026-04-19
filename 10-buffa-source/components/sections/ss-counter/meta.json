@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-counter",
+  "source": "sections/ss-counter.liquid",
+  "schema_name": "SS - Counter",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

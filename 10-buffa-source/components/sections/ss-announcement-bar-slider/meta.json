@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-announcement-bar-slider",
+  "source": "sections/ss-announcement-bar-slider.liquid",
+  "schema_name": "SS - Announcement Slider",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

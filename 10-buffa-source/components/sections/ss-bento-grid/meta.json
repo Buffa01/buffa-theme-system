@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-bento-grid",
+  "source": "sections/ss-bento-grid.liquid",
+  "schema_name": "SS - Bento Grid",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

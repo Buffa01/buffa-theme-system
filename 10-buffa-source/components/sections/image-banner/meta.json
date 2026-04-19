@@ -1,0 +1,9 @@
+{
+  "section_type": "image-banner",
+  "source": "sections/image-banner.liquid",
+  "schema_name": "t:sections.image-banner.name",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

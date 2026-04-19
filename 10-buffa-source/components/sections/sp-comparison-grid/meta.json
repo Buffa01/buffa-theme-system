@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-comparison-grid",
+  "source": "sections/sp-comparison-grid.liquid",
+  "schema_name": "🚀SP - Comparison Grid",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

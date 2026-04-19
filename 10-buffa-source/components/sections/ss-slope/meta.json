@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-slope",
+  "source": "sections/ss-slope.liquid",
+  "schema_name": "SS - Slope",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-tabs",
+  "source": "sections/sp-tabs.liquid",
+  "schema_name": "🚀SP - Tabs",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

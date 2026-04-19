@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-trust-badges",
+  "source": "sections/sp-trust-badges.liquid",
+  "schema_name": "🚀SP - Trust Badges",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

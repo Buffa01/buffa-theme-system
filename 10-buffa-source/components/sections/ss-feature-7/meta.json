@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-feature-7",
+  "source": "sections/ss-feature-7.liquid",
+  "schema_name": "SS - Feature #7",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

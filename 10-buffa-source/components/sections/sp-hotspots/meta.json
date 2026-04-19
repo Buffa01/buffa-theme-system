@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-hotspots",
+  "source": "sections/sp-hotspots.liquid",
+  "schema_name": "🚀SP - Hotspots",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

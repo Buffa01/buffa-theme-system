@@ -1,0 +1,9 @@
+{
+  "section_type": "special-banner",
+  "source": "sections/special-banner.liquid",
+  "schema_name": "t:sections.special_banner.name",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

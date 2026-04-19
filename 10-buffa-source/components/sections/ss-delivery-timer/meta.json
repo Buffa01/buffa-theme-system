@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-delivery-timer",
+  "source": "sections/ss-delivery-timer.liquid",
+  "schema_name": "SS - Delivery Timer",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

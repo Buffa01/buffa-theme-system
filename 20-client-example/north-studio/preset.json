@@ -1,0 +1,9 @@
+{
+  "client": "North Studio",
+  "base": "services-agency",
+  "notes": [
+    "Mantiene todos los componentes del theme para no perder inventario.",
+    "La limpieza aplicada solo toca runtime global y dependencias externas no necesarias.",
+    "No cambia UI ni remueve secciones del catálogo."
+  ]
+}

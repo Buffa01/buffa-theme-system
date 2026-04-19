@@ -1,0 +1,9 @@
+{
+  "section_type": "multicolumn",
+  "source": "sections/multicolumn.liquid",
+  "schema_name": "multicolumn",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

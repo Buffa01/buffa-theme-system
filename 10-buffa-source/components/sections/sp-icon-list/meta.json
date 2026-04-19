@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-icon-list",
+  "source": "sections/sp-icon-list.liquid",
+  "schema_name": "🚀SP - Icon List",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

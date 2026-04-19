@@ -1,0 +1,9 @@
+{
+  "section_type": "ss-atc-button-3",
+  "source": "sections/ss-atc-button-3.liquid",
+  "schema_name": "SS - ATC Button #3",
+  "vendor": "section-store",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

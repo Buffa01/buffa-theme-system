@@ -1,0 +1,11 @@
+{
+  "section_type": "sp-video-hero",
+  "source": "sections/sp-video-hero.liquid",
+  "schema_name": "🚀SP - Video Hero",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [
+    "templates/index.json"
+  ],
+  "is_core": false
+}

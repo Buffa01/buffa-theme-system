@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-triptych",
+  "source": "sections/sp-triptych.liquid",
+  "schema_name": "🚀SP - Triptych",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-copy-banner",
+  "source": "sections/sp-copy-banner.liquid",
+  "schema_name": "🚀SP - Copy Banner",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

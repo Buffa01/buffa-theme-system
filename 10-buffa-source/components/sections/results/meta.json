@@ -1,0 +1,9 @@
+{
+  "section_type": "results",
+  "source": "sections/results.liquid",
+  "schema_name": "Results",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

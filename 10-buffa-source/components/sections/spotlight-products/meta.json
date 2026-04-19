@@ -1,0 +1,9 @@
+{
+  "section_type": "spotlight-products",
+  "source": "sections/spotlight-products.liquid",
+  "schema_name": "t:sections.spotlight-products.name",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [],
+  "is_core": false
+}

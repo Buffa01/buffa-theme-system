@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-with-text",
+  "source": "sections/sp-video-with-text.liquid",
+  "schema_name": "🚀SP - Video with Text",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

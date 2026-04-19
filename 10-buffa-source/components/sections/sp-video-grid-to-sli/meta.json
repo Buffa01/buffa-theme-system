@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-grid-to-sli",
+  "source": "sections/sp-video-grid-to-sli.liquid",
+  "schema_name": "🚀SP - Video Grid to Sli",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

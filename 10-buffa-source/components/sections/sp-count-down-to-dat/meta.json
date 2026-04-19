@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-count-down-to-dat",
+  "source": "sections/sp-count-down-to-dat.liquid",
+  "schema_name": "🚀SP - Count Down to Dat",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

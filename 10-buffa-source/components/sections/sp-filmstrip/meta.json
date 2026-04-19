@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-filmstrip",
+  "source": "sections/sp-filmstrip.liquid",
+  "schema_name": "🚀SP - Filmstrip",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

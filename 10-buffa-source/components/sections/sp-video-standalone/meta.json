@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-video-standalone",
+  "source": "sections/sp-video-standalone.liquid",
+  "schema_name": "🚀SP - Video Standalone",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

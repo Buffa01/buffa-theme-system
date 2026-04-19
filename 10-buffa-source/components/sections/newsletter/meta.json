@@ -1,0 +1,18 @@
+{
+  "section_type": "newsletter",
+  "source": "sections/newsletter.liquid",
+  "schema_name": "t:sections.newsletter.name",
+  "vendor": "custom-or-native",
+  "family": "optional-section",
+  "template_usage": [
+    "templates/404.json",
+    "templates/article.json",
+    "templates/blog.json",
+    "templates/cart.json",
+    "templates/collection.json",
+    "templates/list-collections.json",
+    "templates/page.sobre-nosotros.json",
+    "templates/search.json"
+  ],
+  "is_core": false
+}

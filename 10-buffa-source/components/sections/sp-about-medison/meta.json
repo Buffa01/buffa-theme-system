@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-about-medison",
+  "source": "sections/sp-about-medison.liquid",
+  "schema_name": "🚀SP - About Medison",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}

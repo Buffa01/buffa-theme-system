@@ -1,0 +1,386 @@
+[
+  {
+    "section_type": "announcement-bar",
+    "source": "sections/announcement-bar.liquid",
+    "schema_name": "t:sections.announcement-bar.name",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "apps",
+    "source": "sections/apps.liquid",
+    "schema_name": "t:sections.apps.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "cart-drawer",
+    "source": "sections/cart-drawer.liquid",
+    "schema_name": "Cart drawer",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "cart-icon-bubble",
+    "source": "sections/cart-icon-bubble.liquid",
+    "schema_name": "cart-icon-bubble",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "cart-live-region-text",
+    "source": "sections/cart-live-region-text.liquid",
+    "schema_name": "cart-live-region-text",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "cart-notification-button",
+    "source": "sections/cart-notification-button.liquid",
+    "schema_name": "cart-notification-button",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "cart-notification-product",
+    "source": "sections/cart-notification-product.liquid",
+    "schema_name": "cart-notification-product",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "footer-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470",
+    "source": "sections/footer-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470.json",
+    "schema_name": "footer-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "footer-group.context.international",
+    "source": "sections/footer-group.context.international.json",
+    "schema_name": "footer-group.context.international",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "footer-group",
+    "source": "sections/footer-group.json",
+    "schema_name": "footer-group",
+    "vendor": "shrine",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "footer",
+    "source": "sections/footer.liquid",
+    "schema_name": "t:sections.footer.name",
+    "vendor": "shrine",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "header-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470",
+    "source": "sections/header-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470.json",
+    "schema_name": "header-group.context.04d13b88-4025-4eda-aa29-07fdfbea8470",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "header-group.context.international",
+    "source": "sections/header-group.context.international.json",
+    "schema_name": "header-group.context.international",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "header-group",
+    "source": "sections/header-group.json",
+    "schema_name": "header-group",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "header",
+    "source": "sections/header.liquid",
+    "schema_name": "t:sections.header.name",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "main-404",
+    "source": "sections/main-404.liquid",
+    "schema_name": "main-404",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/404.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-account",
+    "source": "sections/main-account.liquid",
+    "schema_name": "t:sections.main-account.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/account.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-activate-account",
+    "source": "sections/main-activate-account.liquid",
+    "schema_name": "t:sections.main-activate-account.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/activate_account.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-addresses",
+    "source": "sections/main-addresses.liquid",
+    "schema_name": "t:sections.main-addresses.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/addresses.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-article",
+    "source": "sections/main-article.liquid",
+    "schema_name": "t:sections.main-article.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/article.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-blog",
+    "source": "sections/main-blog.liquid",
+    "schema_name": "t:sections.main-blog.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/blog.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-cart-footer",
+    "source": "sections/main-cart-footer.liquid",
+    "schema_name": "t:sections.main-cart-footer.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/cart.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-cart-items",
+    "source": "sections/main-cart-items.liquid",
+    "schema_name": "t:sections.main-cart-items.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/cart.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-collection-banner",
+    "source": "sections/main-collection-banner.liquid",
+    "schema_name": "t:sections.main-collection-banner.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/collection.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-collection-product-grid",
+    "source": "sections/main-collection-product-grid.liquid",
+    "schema_name": "t:sections.main-collection-product-grid.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/collection.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-list-collections",
+    "source": "sections/main-list-collections.liquid",
+    "schema_name": "t:sections.main-list-collections.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/list-collections.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-login",
+    "source": "sections/main-login.liquid",
+    "schema_name": "t:sections.main-login.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/login.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-order",
+    "source": "sections/main-order.liquid",
+    "schema_name": "t:sections.main-order.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/order.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-page",
+    "source": "sections/main-page.liquid",
+    "schema_name": "t:sections.main-page.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/page.contact.json",
+      "templates/page.faq.json",
+      "templates/page.json",
+      "templates/page.sobre-nosotros.json",
+      "templates/page.track-order.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-password-footer",
+    "source": "sections/main-password-footer.liquid",
+    "schema_name": "t:sections.main-password-footer.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "main-password-header",
+    "source": "sections/main-password-header.liquid",
+    "schema_name": "t:sections.main-password-header.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "main-product",
+    "source": "sections/main-product.liquid",
+    "schema_name": "t:sections.main-product.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-register",
+    "source": "sections/main-register.liquid",
+    "schema_name": "t:sections.main-register.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/register.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-reset-password",
+    "source": "sections/main-reset-password.liquid",
+    "schema_name": "t:sections.main-reset-password.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/customers/reset_password.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "main-search",
+    "source": "sections/main-search.liquid",
+    "schema_name": "t:sections.main-search.name",
+    "vendor": "custom-or-native",
+    "family": "commerce-core",
+    "template_usage": [
+      "templates/search.json"
+    ],
+    "is_core": true
+  },
+  {
+    "section_type": "pickup-availability",
+    "source": "sections/pickup-availability.liquid",
+    "schema_name": "pickup-availability",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "predictive-search",
+    "source": "sections/predictive-search.liquid",
+    "schema_name": "predictive-search",
+    "vendor": "custom-or-native",
+    "family": "theme-shell",
+    "template_usage": [],
+    "is_core": true
+  },
+  {
+    "section_type": "related-products",
+    "source": "sections/related-products.liquid",
+    "schema_name": "t:sections.related-products.name",
+    "vendor": "custom-or-native",
+    "family": "optional-section",
+    "template_usage": [
+      "templates/product.json"
+    ],
+    "is_core": true
+  }
+]

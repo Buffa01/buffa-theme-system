@@ -1,0 +1,9 @@
+{
+  "section_type": "sp-count-down-to-date",
+  "source": "sections/sp-count-down-to-date.liquid",
+  "schema_name": "🚀SP - Count Down to Date",
+  "vendor": "sections-pro",
+  "family": "marketing-section",
+  "template_usage": [],
+  "is_core": false
+}
